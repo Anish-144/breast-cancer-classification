@@ -1,0 +1,3 @@
+test_row,dataset_index,true_label,true_diagnosis,predicted_label,predicted_diagnosis,P_malignant,P_benign,worst concave points,worst perimeter,mean concave points,worst radius,mean perimeter
+16,541,1,benign,0,malignant,0.6341,0.3659,0.1205,113.5,0.0389,16.22,95.81
+53,73,0,malignant,1,benign,0.0913,0.9087,0.1383,110.3,0.0507,16.57,90.43

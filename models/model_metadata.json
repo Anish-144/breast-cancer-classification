@@ -1,0 +1,163 @@
+{
+  "project": "Breast Cancer Classification (Set A)",
+  "selected_model": "LogisticRegression",
+  "selection_rule": "Primary criterion: lowest expected error cost on out-of-fold training predictions, with a false negative (malignant predicted benign) costing 10 and a false positive (benign predicted malignant) costing 1. Tie-breakers, in order: higher mean CV malignant recall, higher mean CV ROC-AUC, then the simpler / more interpretable model. Both ML models must beat the dummy baseline. The model is chosen before the test set is evaluated.",
+  "feature_names_in_order": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "n_features": 30,
+  "class_map": {
+    "0": "malignant",
+    "1": "benign"
+  },
+  "default_threshold": 0.5,
+  "operating_threshold": 0.5,
+  "cost_optimal_threshold_oof": 0.09,
+  "cost_optimal_oof_cost": 36,
+  "default_oof_cost": 64,
+  "cost_assumption": {
+    "false_negative": 10,
+    "false_positive": 1
+  },
+  "random_state": 42,
+  "cv_folds": 5,
+  "cv_metrics_mean": {
+    "accuracy": 0.978,
+    "roc_auc": 0.9959,
+    "precision_benign": 0.9795,
+    "recall_benign": 0.986,
+    "f1_benign": 0.9825,
+    "precision_malignant": 0.977,
+    "recall_malignant": 0.9647,
+    "f1_malignant": 0.9703
+  },
+  "cv_metrics_std": {
+    "accuracy": 0.0098,
+    "roc_auc": 0.005,
+    "precision_benign": 0.0162,
+    "recall_benign": 0.0131,
+    "f1_benign": 0.0078,
+    "precision_malignant": 0.0214,
+    "recall_malignant": 0.0288,
+    "f1_malignant": 0.0135
+  },
+  "out_of_fold_cost": 64,
+  "test_metrics": {
+    "selected_model": "LogisticRegression",
+    "accuracy": 0.9825,
+    "dummy_accuracy": 0.6316,
+    "macro_avg": {
+      "precision": 0.9812,
+      "recall": 0.9812,
+      "f1": 0.9812
+    },
+    "weighted_avg": {
+      "precision": 0.9825,
+      "recall": 0.9825,
+      "f1": 0.9825
+    },
+    "per_class": {
+      "malignant": {
+        "precision": 0.9762,
+        "recall": 0.9762,
+        "f1": 0.9762,
+        "support": 42
+      },
+      "benign": {
+        "precision": 0.9861,
+        "recall": 0.9861,
+        "f1": 0.9861,
+        "support": 72
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "malignant(0)",
+        "benign(1)"
+      ],
+      "matrix_actual_by_predicted": [
+        [
+          41,
+          1
+        ],
+        [
+          1,
+          71
+        ]
+      ],
+      "TP_malignant": 41,
+      "FN_malignant_predicted_benign": 1,
+      "FP_benign_predicted_malignant": 1,
+      "TN_benign": 71
+    },
+    "malignant_recall": 0.9762,
+    "malignant_recall_formula": "TP_0/(TP_0+FN_0) = 41/(41+1)",
+    "malignant_predicted_benign": 1,
+    "accuracy_ci_95": [
+      0.9561,
+      1.0
+    ],
+    "malignant_recall_ci_95": [
+      0.921,
+      1.0
+    ],
+    "bootstrap_resamples": 2000,
+    "test_set_cost_per_model": {
+      "DummyClassifier": {
+        "cost": 420,
+        "false_negatives": 42,
+        "false_positives": 0
+      },
+      "LogisticRegression": {
+        "cost": 11,
+        "false_negatives": 1,
+        "false_positives": 1
+      },
+      "RandomForest": {
+        "cost": 33,
+        "false_negatives": 3,
+        "false_positives": 3
+      }
+    },
+    "cost_assumption": {
+      "false_negative": 10,
+      "false_positive": 1
+    },
+    "n_test": 114,
+    "n_misclassified": 2
+  },
+  "sklearn_version": "1.7.1",
+  "numpy_version": "2.3.1",
+  "pandas_version": "2.3.1",
+  "python_version": "3.13.3",
+  "training_date": "2026-12-09"
+}

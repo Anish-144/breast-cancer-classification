@@ -1,0 +1,24 @@
+# Breast Cancer Classification -- dependencies
+# Lower-bound pins compatible with Python 3.10+ (CPU only, no GPU).
+# The exact versions this project was tested with are listed in the README.
+# NOTE: if your installed scikit-learn differs from the version that saved
+# models/model.joblib, re-run `python train.py` to regenerate the model.
+
+# --- Core ML / data stack (required by train.py and predict.py) ---
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+matplotlib>=3.6
+seaborn>=0.12
+joblib>=1.2
+
+# --- Used by write_eda_report() for Markdown tables (.to_markdown) ---
+tabulate>=0.9
+
+# --- Optional bonus: FastAPI /predict endpoint (api.py) ---
+fastapi>=0.100
+uvicorn>=0.23
+pydantic>=2.0
+
+# --- Dev only: unit tests (pytest tests/) ---
+pytest>=7.0

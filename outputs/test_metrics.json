@@ -1,0 +1,84 @@
+{
+  "selected_model": "LogisticRegression",
+  "accuracy": 0.9825,
+  "dummy_accuracy": 0.6316,
+  "macro_avg": {
+    "precision": 0.9812,
+    "recall": 0.9812,
+    "f1": 0.9812
+  },
+  "weighted_avg": {
+    "precision": 0.9825,
+    "recall": 0.9825,
+    "f1": 0.9825
+  },
+  "per_class": {
+    "malignant": {
+      "precision": 0.9762,
+      "recall": 0.9762,
+      "f1": 0.9762,
+      "support": 42
+    },
+    "benign": {
+      "precision": 0.9861,
+      "recall": 0.9861,
+      "f1": 0.9861,
+      "support": 72
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "malignant(0)",
+      "benign(1)"
+    ],
+    "matrix_actual_by_predicted": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ],
+    "TP_malignant": 41,
+    "FN_malignant_predicted_benign": 1,
+    "FP_benign_predicted_malignant": 1,
+    "TN_benign": 71
+  },
+  "malignant_recall": 0.9762,
+  "malignant_recall_formula": "TP_0/(TP_0+FN_0) = 41/(41+1)",
+  "malignant_predicted_benign": 1,
+  "accuracy_ci_95": [
+    0.9561,
+    1.0
+  ],
+  "malignant_recall_ci_95": [
+    0.921,
+    1.0
+  ],
+  "bootstrap_resamples": 2000,
+  "test_set_cost_per_model": {
+    "DummyClassifier": {
+      "cost": 420,
+      "false_negatives": 42,
+      "false_positives": 0
+    },
+    "LogisticRegression": {
+      "cost": 11,
+      "false_negatives": 1,
+      "false_positives": 1
+    },
+    "RandomForest": {
+      "cost": 33,
+      "false_negatives": 3,
+      "false_positives": 3
+    }
+  },
+  "cost_assumption": {
+    "false_negative": 10,
+    "false_positive": 1
+  },
+  "n_test": 114,
+  "n_misclassified": 2
+}
